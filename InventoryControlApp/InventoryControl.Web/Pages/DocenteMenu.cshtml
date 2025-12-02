@@ -1,0 +1,371 @@
+@page
+@using Microsoft.EntityFrameworkCore
+@using Microsoft.EntityFrameworkCore.ChangeTracking
+@model InventoryControlPages.DocenteModel
+@addTagHelper *,Microsoft.AspNetCore.Mvc.TagHelpers
+@using AlmacenSQLiteEntities;
+@using AlmacenDataContext;
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="~/styles.css">
+    <title>Usuarios</title>
+</head>
+<body>
+    <div class="titles">
+        <h1 id="Inicio">Bienvenido, @Model.docente.Usuario.Usuario1</h1>
+        <p>Docentes</p>
+    </div>
+
+    <div class="titles">
+        <h1>Solicitudes Actuales</h1>
+    </div>
+        <div class="table-database">
+            <table border="1">
+                <thead>
+                    <tr>
+                        <td><p>Id</p></td>
+                        <td><p>Laboratorio</p></td>
+                        <td><p>Hora de entrega</p></td>
+                        <td><p>Hora de devolucion</p></td>
+                        <td><p>Docente</p></td>
+                        <td><p>Estado</p></td>
+                        <td><p>Material</p></td>
+                        <td><p>Cantidad</p></td>
+                        <td><p>Estudiante</p></td>
+                        <td><p>Aprovacion</p></td>
+                    </tr>
+                </thead>
+                <tbody>
+                    @{using(Almacen db = new ()){
+                            IQueryable<DescPedido>? descPedidos = db.DescPedidos.Include(d => d.Pedido).Include(d => d.Material).Where(d => d.Pedido.DocenteId == Model.docente.DocenteId && d.Pedido.EstudianteId != null && d.Pedido.Estado == false && d.Pedido.Fecha.Value.Date > DateTime.Now.Date).OrderBy(d => d.Pedido.Fecha);
+                                if(descPedidos is null || !descPedidos.Any()){
+                                    return;
+                                }
+                                else{
+                                    foreach(var p in descPedidos){
+                                    <tr>
+                                        <td id="id">@p.Pedido.PedidoId</td>
+                                        <td id="campos">@p.Pedido.Laboratorio.Nombre</td>
+                                        <td id="campos">@p.Pedido.HoraEntrega</td>
+                                        <td id="campos">@p.Pedido.HoraDevolucion</td>
+                                        <td id="campos">@p.Pedido.Docente.Nombre</td>
+                                        @if(p.Pedido.Estado == false){
+                                            <td id="campos">NO</td>
+                                        }
+                                        else{
+                                            <td id="campos">SI</td>
+                                        }
+                                        <td id="campos">@p.Material.Categoria.Nombre</td>
+                                        <td id="campos">@p.Cantidad</td>
+                                        <td id="campos">@p.Pedido.Estudiante.Nombre</td>
+                                        <td id="campos">
+                                        <form method="POST" asp-page-handler="Approve">
+                                            <input type="hidden" name="pedidoId" value="@p.Pedido.PedidoId" />
+                                            <button type="submit">Aprobar</button>
+                                        </form>
+                                        <form method="POST" asp-page-handler="Decline">
+                                            <input type="hidden" name="pedidoId" value="@p.Pedido.PedidoId" />
+                                            <button type="submit">Denegar</button>
+                                        </form>
+                                        </td>
+                                    </tr>
+                                }
+                            }
+                        }
+                    }
+                </tbody>
+            </table>
+        </div>
+    <div class="titles">
+        <h1 id="Pedidos">Pedidos Actuales Propios</h1>
+    </div>
+        <div class="table-database">
+            <table border="1">
+                <thead>
+                    <tr>
+                        <td><p>Id</p></td>
+                        <td><p>Laboratorio</p></td>
+                        <td><p>Hora de entrega</p></td>
+                        <td><p>Hora de devolucion</p></td>
+                        <td><p>Docente</p></td>
+                        <td><p>Estado</p></td>
+                        <td><p>Material</p></td>
+                        <td><p>Cantidad</p></td>
+                    </tr>
+                </thead>
+                <tbody>
+                    @{using(Almacen db = new ()){
+                            IQueryable<DescPedido>? descPedidos = db.DescPedidos.Include(d => d.Pedido).Include(d => d.Material).Where(d => d.Pedido.DocenteId == Model.docente.DocenteId && d.Pedido.EstudianteId == null && d.Pedido.Fecha.Value.Date > DateTime.Now.Date).OrderBy(d => d.Pedido.Fecha);
+                                if(descPedidos is null || !descPedidos.Any()){
+                                    return;
+                                }
+                                else{
+                                    foreach(var p in descPedidos){
+                                    <tr>
+                                        <td id="id">@p.Pedido.PedidoId</td>
+                                        <td id="campos">@p.Pedido.Laboratorio.Nombre</td>
+                                        <td id="campos">@p.Pedido.HoraEntrega</td>
+                                        <td id="campos">@p.Pedido.HoraDevolucion</td>
+                                        <td id="campos">@p.Pedido.Docente.Nombre</td>
+                                        @if(p.Pedido.Estado == false){
+                                            <td id="campos">NO</td>
+                                        }
+                                        else{
+                                            <td id="campos">SI</td>
+                                        }
+                                        <td id="campos">@p.Material.Categoria.Nombre</td>
+                                        <td id="campos">@p.Cantidad</td>
+                                    </tr>
+                                }
+                            }
+                        }
+                    }
+                </tbody>
+            </table>
+        </div>
+
+
+        <div class="titles">
+            <h1 id="Solicitud">Hacer un pedido</h1>
+        </div>
+        <div class="insert-database">
+            <div>
+                <p>Nuevo pedido</p>
+                <form method="POST" onsubmit="recargarPagina()">
+                    <div class="fields-table">
+                        <label for="Fecha">Fecha y Hora de entrega:
+                            <input asp-for="pedido.Fecha" placeholder="Fecha" class="form-control" value="@Model.pedido.Fecha" required>
+                        </label>
+                        <span asp-validation-for="pedido.Fecha" class="text-danger"></span>
+                        @{
+                            @if (Model.pedido is not null)
+                            {
+                                int validateHour = UI.DateValidationWeb(Model.pedido.Fecha.ToString());
+                                switch (validateHour)
+                                {
+                                    case 2:
+                                        <span asp-validation-for="pedido.Fecha" class="text-danger">No se permiten selecciones en sábados ni domingos.</span>
+                                        break;
+                                    case 3:
+                                        <span asp-validation-for="pedido.Fecha" class="text-danger">La fecha debe ser un día posterior al día actual y no mayor a una semana.</span>
+                                        break;
+                                    case 4:
+                                        break;
+                                    case 5:
+                                        <span asp-validation-for="pedido.Fecha" class="text-danger">Formato de fecha incorrecto. Intenta de nuevo.</span>
+                                        break;
+                                    case 1:
+                                        // No hay error, proceder con la lógica normal
+                                        break;
+                                }
+
+                                if (UI.HourValidation(Model.pedido.HoraEntrega.ToString()) == false)
+                                {
+                                    <span asp-validation-for="pedido.HoraEntrega" class="text-danger">Horario no válido. Inténtalo de nuevo.</span>
+                                }
+                            }
+                        }
+
+                        <label for="horaDevolucion">Hora de Devolución:
+                            <input asp-for="pedido.HoraDevolucion" placeholder="HoraDevolucion" class="form-control" value="@Model.pedido.HoraDevolucion" required>
+                        </label>
+                        <span asp-validation-for="pedido.HoraDevolucion" class="text-danger"></span>
+
+                        @{
+                            if (Model.pedido is not null)
+                            {
+                                if (UI.HourValidation(Model.pedido.HoraDevolucion.ToString()) == false)
+                                {
+                                    <span asp-validation-for="pedido.HoraDevolucion" class="text-danger">Horario no válido. Inténtalo de nuevo.</span>
+                                }
+
+                                if (Model.pedido.HoraDevolucion <= Model.pedido.HoraEntrega)
+                                {
+                                    <span asp-validation-for="pedido.HoraDevolucion" class="text-danger">La hora de devolución debe ser posterior a la hora de entrega.</span>
+                                }
+                            }
+                        }
+
+                        <select asp-for="pedido.LaboratorioId" placeholder="Laboratorio" class="fields-table" required>
+                            <option value="">Selecciona un laboratorio</option>
+                            @{
+                                using (Almacen db = new Almacen())
+                                {
+                                    List<Laboratorio> laboratorio = db.Laboratorios.ToList();
+
+                                    foreach (var lab in laboratorio)
+                                    {
+                                        <option value="@lab.LaboratorioId">@lab.Nombre</option>
+                                    }
+                                }
+                            }
+                        </select>
+                        <span asp-validation-for="pedido.LaboratorioId" class="text-danger"></span>
+
+                        <select asp-for="categoria.CategoriaId" placeholder="Material" class="fields-table" required>
+                            <option value="">Selecciona una categoria</option>
+                            @{
+                                using (Almacen db = new Almacen())
+                                {
+                                    IQueryable<Categoria> categorias = db.Categorias.Where(c => c.Acceso == "1" || c.Acceso == "2");
+
+                                    foreach (var c in categorias)
+                                    {
+                                        <option value="@c.CategoriaId">@c.Nombre</option>
+                                    }
+                                }
+                            }
+                        </select>
+                        <span asp-validation-for="categoria.CategoriaId" class="text-danger"></span>
+                        @{
+                            if(Model.descPedido is not null){
+                                if(UI.GetMaterialID(Model.categoria.CategoriaId) == 0){
+                                    <span class="text-danger">Ese material no esta disponible.</span>
+                                }
+                            }
+                        }
+
+                        <input asp-for="descPedido.Cantidad" placeholder="Cantidad" class="form-control" required>
+                        <span asp-validation-for="descPedido.Cantidad" class="text-danger"></span>
+
+                        <input type="hidden" asp-for="pedido.DocenteId" value="@Model.docente.DocenteId" />
+                        <span asp-validation-for="pedido.DocenteId" class="text-danger"></span>
+
+                        <input id="enviar" type="submit" />
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="titles">
+            <h1 id="HD">Historial de Solicitudes</h1>
+        </div>
+        <div class="table-database">
+            <table border="1">
+                <thead>
+                    <tr>
+                        <td><p>Id</p></td>
+                        <td><p>Laboratorio</p></td>
+                        <td><p>Hora de entrega</p></td>
+                        <td><p>Hora de devolucion</p></td>
+                        <td><p>Docente</p></td>
+                        <td><p>Estado</p></td>
+                        <td><p>Material</p></td>
+                        <td><p>Cantidad</p></td>
+                    </tr>
+                </thead>
+                <tbody>
+                    @{using(Almacen db = new ()){
+                            IQueryable<DescPedido>? descPedidos = db.DescPedidos.Include(d => d.Pedido).Include(d => d.Material).Where(d => d.Pedido.DocenteId == Model.docente.DocenteId && d.Pedido.Fecha.Value.Date < DateTime.Now.Date).OrderBy(d => d.Pedido.Fecha);
+                                if(descPedidos is null || !descPedidos.Any()){
+                                    return;
+                                }
+                                else{
+                                    foreach(var p in descPedidos){
+                                    <tr>
+                                        <td id="id">@p.Pedido.PedidoId</td>
+                                        <td id="campos">@p.Pedido.Laboratorio.Nombre</td>
+                                        <td id="campos">@p.Pedido.HoraEntrega</td>
+                                        <td id="campos">@p.Pedido.HoraDevolucion</td>
+                                        <td id="campos">@p.Pedido.Docente.Nombre</td>
+                                        @if(p.Pedido.Estado == false){
+                                            <td id="campos">NO</td>
+                                        }
+                                        else{
+                                            <td id="campos">SI</td>
+                                        }
+                                        <td id="campos">@p.Material.Categoria.Nombre</td>
+                                        <td id="campos">@p.Cantidad</td>
+                                    </tr>
+                                }
+                            }
+                        }
+                    }
+                </tbody>
+            </table>
+        </div>
+        <div class="titles">
+            <h1 id="HE">Historial de Solicitudes Estudiantes</h1>
+        </div>
+        <div class="table-database">
+            <table border="1">
+                <thead>
+                    <tr>
+                        <td><p>Id</p></td>
+                        <td><p>Laboratorio</p></td>
+                        <td><p>Hora de entrega</p></td>
+                        <td><p>Hora de devolucion</p></td>
+                        <td><p>Docente</p></td>
+                        <td><p>Estado</p></td>
+                        <td><p>Material</p></td>
+                        <td><p>Cantidad</p></td>
+                        <td><p>Estudiante</p></td>
+                    </tr>
+                </thead>
+                <tbody>
+                    @{using(Almacen db = new ()){
+                            IQueryable<DescPedido>? descPedidos = db.DescPedidos.Include(d => d.Pedido).Include(d => d.Material).Where(d => d.Pedido.DocenteId == Model.docente.DocenteId && d.Pedido.EstudianteId != null && d.Pedido.Estado == true).OrderBy(d => d.Pedido.Fecha);
+                                if(descPedidos is null || !descPedidos.Any()){
+                                    return;
+                                }
+                                else{
+                                    foreach(var p in descPedidos){
+                                    <tr>
+                                        <td id="id">@p.Pedido.PedidoId</td>
+                                        <td id="campos">@p.Pedido.Laboratorio.Nombre</td>
+                                        <td id="campos">@p.Pedido.HoraEntrega</td>
+                                        <td id="campos">@p.Pedido.HoraDevolucion</td>
+                                        <td id="campos">@p.Pedido.Docente.Nombre</td>
+                                        @if(p.Pedido.Estado == false){
+                                            <td id="campos">NO</td>
+                                        }
+                                        else{
+                                            <td id="campos">SI</td>
+                                        }
+                                        <td id="campos">@p.Material.Categoria.Nombre</td>
+                                        <td id="campos">@p.Cantidad</td>
+                                        <td id="campos">@p.Pedido.Estudiante.Nombre</td>
+                                    </tr>
+                                }
+                            }
+                        }
+                    }
+                </tbody>
+            </table>
+        </div>
+        <div class="titles">
+            <h1 id="Materiales">Materiales</h1>
+        </div>
+        <div class="table-database">
+            <table border="1">
+                <thead>
+                    <tr>
+                        <td><p>Id</p></td>
+                        <td><p>Nombre</p></td>
+                        <td><p>Descripcion</p></td>
+                    </tr>
+                </thead>
+                <tbody>
+                    @{using(Almacen db = new ()){
+                                if(db.Categorias is null || !db.Categorias.Any()){
+                                    return;
+                                }
+                                else{
+                                    foreach(var c in db.Categorias){
+                                    <tr>
+                                        <td id="id">@c.CategoriaId</td>
+                                        <td id="campos">@c.Nombre</td>
+                                        <td id="campos">@c.Descripcion</td>
+                                    </tr>
+                                }
+                            }
+                        }
+                    }
+                </tbody>
+            </table>
+        </div>
+</body>
+</html>
