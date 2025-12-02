@@ -1,0 +1,14 @@
+C:\Users\david\PA17BAgo-Dic2023\1P\P2ConversionBytesString\obj\Debug\net7.0\P2ConversionBytesString.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\PA17BAgo-Dic2023\1P\P2ConversionBytesString\obj\Debug\net7.0\P2ConversionBytesString.AssemblyInfoInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\1P\P2ConversionBytesString\obj\Debug\net7.0\P2ConversionBytesString.AssemblyInfo.cs
+C:\Users\david\PA17BAgo-Dic2023\1P\P2ConversionBytesString\obj\Debug\net7.0\P2ConversionBytesString.csproj.CoreCompileInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\1P\P2ConversionBytesString\bin\Debug\net7.0\P2ConversionBytesString.exe
+C:\Users\david\PA17BAgo-Dic2023\1P\P2ConversionBytesString\bin\Debug\net7.0\P2ConversionBytesString.deps.json
+C:\Users\david\PA17BAgo-Dic2023\1P\P2ConversionBytesString\bin\Debug\net7.0\P2ConversionBytesString.runtimeconfig.json
+C:\Users\david\PA17BAgo-Dic2023\1P\P2ConversionBytesString\bin\Debug\net7.0\P2ConversionBytesString.dll
+C:\Users\david\PA17BAgo-Dic2023\1P\P2ConversionBytesString\bin\Debug\net7.0\P2ConversionBytesString.pdb
+C:\Users\david\PA17BAgo-Dic2023\1P\P2ConversionBytesString\obj\Debug\net7.0\P2ConversionBytesString.dll
+C:\Users\david\PA17BAgo-Dic2023\1P\P2ConversionBytesString\obj\Debug\net7.0\refint\P2ConversionBytesString.dll
+C:\Users\david\PA17BAgo-Dic2023\1P\P2ConversionBytesString\obj\Debug\net7.0\P2ConversionBytesString.pdb
+C:\Users\david\PA17BAgo-Dic2023\1P\P2ConversionBytesString\obj\Debug\net7.0\P2ConversionBytesString.genruntimeconfig.cache
+C:\Users\david\PA17BAgo-Dic2023\1P\P2ConversionBytesString\obj\Debug\net7.0\ref\P2ConversionBytesString.dll

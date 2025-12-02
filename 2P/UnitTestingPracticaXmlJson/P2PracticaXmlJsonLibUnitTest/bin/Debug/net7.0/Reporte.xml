@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfEquipo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Equipo Id="1" Modelo="TBS19" Descripcion="Osciloscopio" FechaEntrada="1990-04-02T00:00:00" Marca="Tektronix" Categoria="Digital" PrecioInicial="800" PrecioActual="890" />
+  <Equipo Id="2" Modelo="87V" Descripcion="Multimetro Digital" FechaEntrada="2000-12-12T00:00:00" Marca="Rigol" Categoria="Analogico" PrecioInicial="450" PrecioActual="450" />
+  <Equipo Id="3" Modelo="DGS100" Descripcion="Generador de Funciones" FechaEntrada="1999-05-22T00:00:00" Marca="Fluke" Categoria="Digital" PrecioInicial="350" PrecioActual="950" />
+</ArrayOfEquipo>

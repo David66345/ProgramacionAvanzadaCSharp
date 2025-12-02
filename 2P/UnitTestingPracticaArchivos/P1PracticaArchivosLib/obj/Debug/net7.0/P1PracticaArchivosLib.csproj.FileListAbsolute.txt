@@ -1,0 +1,11 @@
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaArchivos\P1PracticaArchivosLib\bin\Debug\net7.0\P1PracticaArchivosLib.deps.json
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaArchivos\P1PracticaArchivosLib\bin\Debug\net7.0\P1PracticaArchivosLib.dll
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaArchivos\P1PracticaArchivosLib\bin\Debug\net7.0\P1PracticaArchivosLib.pdb
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaArchivos\P1PracticaArchivosLib\obj\Debug\net7.0\P1PracticaArchivosLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaArchivos\P1PracticaArchivosLib\obj\Debug\net7.0\P1PracticaArchivosLib.AssemblyInfoInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaArchivos\P1PracticaArchivosLib\obj\Debug\net7.0\P1PracticaArchivosLib.AssemblyInfo.cs
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaArchivos\P1PracticaArchivosLib\obj\Debug\net7.0\P1PracticaArchivosLib.csproj.CoreCompileInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaArchivos\P1PracticaArchivosLib\obj\Debug\net7.0\P1PracticaArchivosLib.dll
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaArchivos\P1PracticaArchivosLib\obj\Debug\net7.0\refint\P1PracticaArchivosLib.dll
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaArchivos\P1PracticaArchivosLib\obj\Debug\net7.0\P1PracticaArchivosLib.pdb
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaArchivos\P1PracticaArchivosLib\obj\Debug\net7.0\ref\P1PracticaArchivosLib.dll

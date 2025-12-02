@@ -1,0 +1,29 @@
+//Teniendo un archivo como el siguiente
+
+5
++
+6
+res =
+
+4
+-
+3
+res =
+
+1
+/
+4
+res =
+
+1/2
++
+3/16
+
+/*
+Se tiene que abrir el archivo, leer los numeros y la expresion que se esta realizando
+Una vez que la lee tiene que poner el resultado en la operacion 
+*/
+
+//Minima expresion
+//Tiene que tener funciones para cada cosa
+//Tiene que tener pruebas unitarias, minimo 20 pruebas

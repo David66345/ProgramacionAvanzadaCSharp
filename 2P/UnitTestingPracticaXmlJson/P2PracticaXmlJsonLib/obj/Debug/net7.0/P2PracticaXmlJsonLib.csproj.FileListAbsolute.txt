@@ -1,0 +1,15 @@
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaXmlJson\P2PracticaXmlJsonLib\bin\Debug\net7.0\P2PracticaXmlJsonLib.deps.json
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaXmlJson\P2PracticaXmlJsonLib\bin\Debug\net7.0\P2PracticaXmlJsonLib.dll
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaXmlJson\P2PracticaXmlJsonLib\bin\Debug\net7.0\P2PracticaXmlJsonLib.pdb
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaXmlJson\P2PracticaXmlJsonLib\bin\Debug\net7.0\PersonLibrary.dll
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaXmlJson\P2PracticaXmlJsonLib\bin\Debug\net7.0\PersonLibrary.pdb
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaXmlJson\P2PracticaXmlJsonLib\obj\Debug\net7.0\P2PracticaXmlJsonLib.csproj.AssemblyReference.cache
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaXmlJson\P2PracticaXmlJsonLib\obj\Debug\net7.0\P2PracticaXmlJsonLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaXmlJson\P2PracticaXmlJsonLib\obj\Debug\net7.0\P2PracticaXmlJsonLib.AssemblyInfoInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaXmlJson\P2PracticaXmlJsonLib\obj\Debug\net7.0\P2PracticaXmlJsonLib.AssemblyInfo.cs
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaXmlJson\P2PracticaXmlJsonLib\obj\Debug\net7.0\P2PracticaXmlJsonLib.csproj.CoreCompileInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaXmlJson\P2PracticaXmlJsonLib\obj\Debug\net7.0\P2PracticaXmlJsonLib.csproj.CopyComplete
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaXmlJson\P2PracticaXmlJsonLib\obj\Debug\net7.0\P2PracticaXmlJsonLib.dll
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaXmlJson\P2PracticaXmlJsonLib\obj\Debug\net7.0\refint\P2PracticaXmlJsonLib.dll
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaXmlJson\P2PracticaXmlJsonLib\obj\Debug\net7.0\P2PracticaXmlJsonLib.pdb
+C:\Users\david\PA17BAgo-Dic2023\2P\UnitTestingPracticaXmlJson\P2PracticaXmlJsonLib\obj\Debug\net7.0\ref\P2PracticaXmlJsonLib.dll

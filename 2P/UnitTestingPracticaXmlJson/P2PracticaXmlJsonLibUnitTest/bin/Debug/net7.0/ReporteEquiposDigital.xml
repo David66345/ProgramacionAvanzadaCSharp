@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfEquipo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Equipo Id="2" Modelo="TBS19" Descripcion="Osciloscopio" FechaEntrada="1990-04-02T00:00:00" Marca="Tektronix" Categoria="Digital" PrecioInicial="800" PrecioActual="890" />
+  <Equipo Id="1" Modelo="DGS100" Descripcion="Generador de Funciones" FechaEntrada="1999-05-22T00:00:00" Marca="Fluke" Categoria="Digital" PrecioInicial="350" PrecioActual="950" />
+</ArrayOfEquipo>

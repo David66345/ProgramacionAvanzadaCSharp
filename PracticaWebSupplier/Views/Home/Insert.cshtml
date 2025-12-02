@@ -1,0 +1,76 @@
+@page
+@using NorthwindSQLiteEntity;
+@using NorthwindDataContext;
+@using Microsoft.EntityFrameworkCore;
+@model PracticaWebSupplier.Models.SupplierModel
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supplier Data</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th, td {
+            padding: 8px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        /* Style the empty rows differently, e.g., with a background color */
+        table tr:nth-child(5), table tr:nth-child(6) {
+            background-color: #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Supplier Data</h1>
+    <table>
+        <tr>
+            <th>Supplier ID</th>
+            <th>Company Name</th>
+            <th>Contact Name</th>
+            <th>Phone</th>
+        </tr>
+        @using (Northwind db = new Northwind())
+        {
+            foreach (var supplier in db.Suppliers)
+            {
+                <tr>
+                    <td>@supplier.SupplierId</td>
+                    <td>@supplier.CompanyName</td>
+                    <td>@supplier.ContactName</td>
+                    <td>@supplier.Phone</td>
+                </tr>
+            }
+        }
+    </table>
+
+    <div class="container" style="width:40%;margin-top:2%">
+        <div>
+            <h2>Add New Supplier</h2>
+             @using (Html.BeginForm("Supplier", "Home", FormMethod.Post))
+            {
+                @Html.TextBoxFor(model => model.CompanyName, new { @class = "form-control", @placeholder = "Company Name" })
+                @Html.TextBoxFor(model => model.ContactName, new { @class = "form-control", @placeholder = "Contact Name" })
+                @Html.TextBoxFor(model => model.Phone, new { @class = "form-control", @placeholder = "Phone" })
+
+                <input type="submit" value="Submit" class="btn btn-block btn-primary" />
+            }
+        </div>
+    </div>
+</body>
+</html>
+

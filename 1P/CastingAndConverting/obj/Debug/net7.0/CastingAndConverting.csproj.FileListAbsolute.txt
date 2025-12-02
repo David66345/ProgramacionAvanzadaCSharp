@@ -1,0 +1,15 @@
+C:\Users\Usuario\7B1\1P\CastingAndConverting\bin\Debug\net7.0\CastingAndConverting.exe
+C:\Users\Usuario\7B1\1P\CastingAndConverting\bin\Debug\net7.0\CastingAndConverting.deps.json
+C:\Users\Usuario\7B1\1P\CastingAndConverting\bin\Debug\net7.0\CastingAndConverting.runtimeconfig.json
+C:\Users\Usuario\7B1\1P\CastingAndConverting\bin\Debug\net7.0\CastingAndConverting.dll
+C:\Users\Usuario\7B1\1P\CastingAndConverting\bin\Debug\net7.0\CastingAndConverting.pdb
+C:\Users\Usuario\7B1\1P\CastingAndConverting\obj\Debug\net7.0\CastingAndConverting.csproj.AssemblyReference.cache
+C:\Users\Usuario\7B1\1P\CastingAndConverting\obj\Debug\net7.0\CastingAndConverting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\7B1\1P\CastingAndConverting\obj\Debug\net7.0\CastingAndConverting.AssemblyInfoInputs.cache
+C:\Users\Usuario\7B1\1P\CastingAndConverting\obj\Debug\net7.0\CastingAndConverting.AssemblyInfo.cs
+C:\Users\Usuario\7B1\1P\CastingAndConverting\obj\Debug\net7.0\CastingAndConverting.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\7B1\1P\CastingAndConverting\obj\Debug\net7.0\CastingAndConverting.dll
+C:\Users\Usuario\7B1\1P\CastingAndConverting\obj\Debug\net7.0\refint\CastingAndConverting.dll
+C:\Users\Usuario\7B1\1P\CastingAndConverting\obj\Debug\net7.0\CastingAndConverting.pdb
+C:\Users\Usuario\7B1\1P\CastingAndConverting\obj\Debug\net7.0\CastingAndConverting.genruntimeconfig.cache
+C:\Users\Usuario\7B1\1P\CastingAndConverting\obj\Debug\net7.0\ref\CastingAndConverting.dll

@@ -1,0 +1,14 @@
+C:\Users\david\PA17BAgo-Dic2023\1P\P1TablaVariables\bin\Debug\net7.0\P1TablaVariables.exe
+C:\Users\david\PA17BAgo-Dic2023\1P\P1TablaVariables\bin\Debug\net7.0\P1TablaVariables.deps.json
+C:\Users\david\PA17BAgo-Dic2023\1P\P1TablaVariables\bin\Debug\net7.0\P1TablaVariables.runtimeconfig.json
+C:\Users\david\PA17BAgo-Dic2023\1P\P1TablaVariables\bin\Debug\net7.0\P1TablaVariables.dll
+C:\Users\david\PA17BAgo-Dic2023\1P\P1TablaVariables\bin\Debug\net7.0\P1TablaVariables.pdb
+C:\Users\david\PA17BAgo-Dic2023\1P\P1TablaVariables\obj\Debug\net7.0\P1TablaVariables.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\PA17BAgo-Dic2023\1P\P1TablaVariables\obj\Debug\net7.0\P1TablaVariables.AssemblyInfoInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\1P\P1TablaVariables\obj\Debug\net7.0\P1TablaVariables.AssemblyInfo.cs
+C:\Users\david\PA17BAgo-Dic2023\1P\P1TablaVariables\obj\Debug\net7.0\P1TablaVariables.csproj.CoreCompileInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\1P\P1TablaVariables\obj\Debug\net7.0\P1TablaVariables.dll
+C:\Users\david\PA17BAgo-Dic2023\1P\P1TablaVariables\obj\Debug\net7.0\refint\P1TablaVariables.dll
+C:\Users\david\PA17BAgo-Dic2023\1P\P1TablaVariables\obj\Debug\net7.0\P1TablaVariables.pdb
+C:\Users\david\PA17BAgo-Dic2023\1P\P1TablaVariables\obj\Debug\net7.0\P1TablaVariables.genruntimeconfig.cache
+C:\Users\david\PA17BAgo-Dic2023\1P\P1TablaVariables\obj\Debug\net7.0\ref\P1TablaVariables.dll

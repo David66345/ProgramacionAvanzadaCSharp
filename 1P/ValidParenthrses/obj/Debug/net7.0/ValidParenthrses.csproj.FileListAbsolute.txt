@@ -1,0 +1,14 @@
+C:\Users\david\PA17BAgo-Dic2023\1P\ValidParenthrses\bin\Debug\net7.0\ValidParenthrses.exe
+C:\Users\david\PA17BAgo-Dic2023\1P\ValidParenthrses\bin\Debug\net7.0\ValidParenthrses.deps.json
+C:\Users\david\PA17BAgo-Dic2023\1P\ValidParenthrses\bin\Debug\net7.0\ValidParenthrses.runtimeconfig.json
+C:\Users\david\PA17BAgo-Dic2023\1P\ValidParenthrses\bin\Debug\net7.0\ValidParenthrses.dll
+C:\Users\david\PA17BAgo-Dic2023\1P\ValidParenthrses\bin\Debug\net7.0\ValidParenthrses.pdb
+C:\Users\david\PA17BAgo-Dic2023\1P\ValidParenthrses\obj\Debug\net7.0\ValidParenthrses.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\PA17BAgo-Dic2023\1P\ValidParenthrses\obj\Debug\net7.0\ValidParenthrses.AssemblyInfoInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\1P\ValidParenthrses\obj\Debug\net7.0\ValidParenthrses.AssemblyInfo.cs
+C:\Users\david\PA17BAgo-Dic2023\1P\ValidParenthrses\obj\Debug\net7.0\ValidParenthrses.csproj.CoreCompileInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\1P\ValidParenthrses\obj\Debug\net7.0\ValidParenthrses.dll
+C:\Users\david\PA17BAgo-Dic2023\1P\ValidParenthrses\obj\Debug\net7.0\refint\ValidParenthrses.dll
+C:\Users\david\PA17BAgo-Dic2023\1P\ValidParenthrses\obj\Debug\net7.0\ValidParenthrses.pdb
+C:\Users\david\PA17BAgo-Dic2023\1P\ValidParenthrses\obj\Debug\net7.0\ValidParenthrses.genruntimeconfig.cache
+C:\Users\david\PA17BAgo-Dic2023\1P\ValidParenthrses\obj\Debug\net7.0\ref\ValidParenthrses.dll

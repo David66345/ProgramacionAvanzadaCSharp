@@ -1,0 +1,32 @@
+Los indices hacen una tabla virtual donde se ordenan los datos que se requieren, lo que lo hace mas veloz
+Indices simples: solo una tabla
+Indices de Closthers: multiples tablas
+
+Framework se basa en ORM (Object Rattional Mapping), hacer el mapeo de lo que tiene una base de datos
+    Hay dos corrientes:
+        - Code First: Codigo a base de datos
+        - BD First: Base de datos a codigo
+    Migration: toma lo que hay en la base de datos
+
+    scaffolding
+    Lo genera sin la segunda y tercera forma normal
+
+    Linq: se usa programacion funcional
+    F# 
+
+    tipo de dato = .Where(a => <.Id == Id) //Se componen de un predicado, => lambda, tiene tipo IQualable
+    .FistToDefault(b => b.Where(c => ))
+
+ntext: se puede manejar con un string
+
+Las relaciones se tienen que mantener dentro del backend
+
+Navigation Properties: coleccion que obtiene el valor de la relacion de las tablas
+
+COMANDOS
+    - dotnet tool list --global : verfica las herramientas instaladas 
+    - dotnet tool --global dotnet-ef : instala la herramienta
+
+
+Practica:
+    Hacer Query en vivo y en directo

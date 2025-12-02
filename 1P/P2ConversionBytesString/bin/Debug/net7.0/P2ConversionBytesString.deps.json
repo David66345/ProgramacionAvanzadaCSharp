@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "P2ConversionBytesString/1.0.0": {
+        "runtime": {
+          "P2ConversionBytesString.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "P2ConversionBytesString/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

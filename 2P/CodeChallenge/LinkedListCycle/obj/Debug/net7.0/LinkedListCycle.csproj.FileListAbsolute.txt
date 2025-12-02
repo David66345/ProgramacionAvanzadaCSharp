@@ -1,0 +1,14 @@
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\LinkedListCycle\obj\Debug\net7.0\LinkedListCycle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\LinkedListCycle\obj\Debug\net7.0\LinkedListCycle.AssemblyInfoInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\LinkedListCycle\obj\Debug\net7.0\LinkedListCycle.AssemblyInfo.cs
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\LinkedListCycle\obj\Debug\net7.0\LinkedListCycle.csproj.CoreCompileInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\LinkedListCycle\bin\Debug\net7.0\LinkedListCycle.exe
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\LinkedListCycle\bin\Debug\net7.0\LinkedListCycle.deps.json
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\LinkedListCycle\bin\Debug\net7.0\LinkedListCycle.runtimeconfig.json
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\LinkedListCycle\bin\Debug\net7.0\LinkedListCycle.dll
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\LinkedListCycle\bin\Debug\net7.0\LinkedListCycle.pdb
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\LinkedListCycle\obj\Debug\net7.0\LinkedListCycle.dll
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\LinkedListCycle\obj\Debug\net7.0\refint\LinkedListCycle.dll
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\LinkedListCycle\obj\Debug\net7.0\LinkedListCycle.pdb
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\LinkedListCycle\obj\Debug\net7.0\LinkedListCycle.genruntimeconfig.cache
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\LinkedListCycle\obj\Debug\net7.0\ref\LinkedListCycle.dll

@@ -1,0 +1,14 @@
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\RemoveDuplicatesFromSortedList\obj\Debug\net7.0\RemoveDuplicatesFromSortedList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\RemoveDuplicatesFromSortedList\obj\Debug\net7.0\RemoveDuplicatesFromSortedList.AssemblyInfoInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\RemoveDuplicatesFromSortedList\obj\Debug\net7.0\RemoveDuplicatesFromSortedList.AssemblyInfo.cs
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\RemoveDuplicatesFromSortedList\obj\Debug\net7.0\RemoveDuplicatesFromSortedList.csproj.CoreCompileInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\RemoveDuplicatesFromSortedList\bin\Debug\net7.0\RemoveDuplicatesFromSortedList.exe
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\RemoveDuplicatesFromSortedList\bin\Debug\net7.0\RemoveDuplicatesFromSortedList.deps.json
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\RemoveDuplicatesFromSortedList\bin\Debug\net7.0\RemoveDuplicatesFromSortedList.runtimeconfig.json
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\RemoveDuplicatesFromSortedList\bin\Debug\net7.0\RemoveDuplicatesFromSortedList.dll
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\RemoveDuplicatesFromSortedList\bin\Debug\net7.0\RemoveDuplicatesFromSortedList.pdb
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\RemoveDuplicatesFromSortedList\obj\Debug\net7.0\RemoveDuplicatesFromSortedList.dll
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\RemoveDuplicatesFromSortedList\obj\Debug\net7.0\refint\RemoveDuplicatesFromSortedList.dll
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\RemoveDuplicatesFromSortedList\obj\Debug\net7.0\RemoveDuplicatesFromSortedList.pdb
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\RemoveDuplicatesFromSortedList\obj\Debug\net7.0\RemoveDuplicatesFromSortedList.genruntimeconfig.cache
+C:\Users\david\PA17BAgo-Dic2023\2P\CodeChallenge\RemoveDuplicatesFromSortedList\obj\Debug\net7.0\ref\RemoveDuplicatesFromSortedList.dll

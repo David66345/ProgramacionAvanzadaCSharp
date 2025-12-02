@@ -1,0 +1,14 @@
+C:\Users\david\PA17BAgo-Dic2023\2P\pruebas\bin\Debug\net7.0\pruebas.exe
+C:\Users\david\PA17BAgo-Dic2023\2P\pruebas\bin\Debug\net7.0\pruebas.deps.json
+C:\Users\david\PA17BAgo-Dic2023\2P\pruebas\bin\Debug\net7.0\pruebas.runtimeconfig.json
+C:\Users\david\PA17BAgo-Dic2023\2P\pruebas\bin\Debug\net7.0\pruebas.dll
+C:\Users\david\PA17BAgo-Dic2023\2P\pruebas\bin\Debug\net7.0\pruebas.pdb
+C:\Users\david\PA17BAgo-Dic2023\2P\pruebas\obj\Debug\net7.0\pruebas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\PA17BAgo-Dic2023\2P\pruebas\obj\Debug\net7.0\pruebas.AssemblyInfoInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\2P\pruebas\obj\Debug\net7.0\pruebas.AssemblyInfo.cs
+C:\Users\david\PA17BAgo-Dic2023\2P\pruebas\obj\Debug\net7.0\pruebas.csproj.CoreCompileInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\2P\pruebas\obj\Debug\net7.0\pruebas.dll
+C:\Users\david\PA17BAgo-Dic2023\2P\pruebas\obj\Debug\net7.0\refint\pruebas.dll
+C:\Users\david\PA17BAgo-Dic2023\2P\pruebas\obj\Debug\net7.0\pruebas.pdb
+C:\Users\david\PA17BAgo-Dic2023\2P\pruebas\obj\Debug\net7.0\pruebas.genruntimeconfig.cache
+C:\Users\david\PA17BAgo-Dic2023\2P\pruebas\obj\Debug\net7.0\ref\pruebas.dll

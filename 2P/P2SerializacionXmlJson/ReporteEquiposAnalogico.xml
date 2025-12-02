@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfEquipo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Equipo Id="2" Modelo="DG1022Z" Descripcion="Generador de Funciones" FechaEntrada="2000-02-15T00:00:00" Marca="Rigol" Categoria="Analogico" PrecioInicial="350" PrecioActual="600" />
+</ArrayOfEquipo>

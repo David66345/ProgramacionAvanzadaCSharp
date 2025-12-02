@@ -1,0 +1,14 @@
+C:\Users\david\PA17BAgo-Dic2023\1P\FloodFill\bin\Debug\net7.0\FloodFill.exe
+C:\Users\david\PA17BAgo-Dic2023\1P\FloodFill\bin\Debug\net7.0\FloodFill.deps.json
+C:\Users\david\PA17BAgo-Dic2023\1P\FloodFill\bin\Debug\net7.0\FloodFill.runtimeconfig.json
+C:\Users\david\PA17BAgo-Dic2023\1P\FloodFill\bin\Debug\net7.0\FloodFill.dll
+C:\Users\david\PA17BAgo-Dic2023\1P\FloodFill\bin\Debug\net7.0\FloodFill.pdb
+C:\Users\david\PA17BAgo-Dic2023\1P\FloodFill\obj\Debug\net7.0\FloodFill.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\PA17BAgo-Dic2023\1P\FloodFill\obj\Debug\net7.0\FloodFill.AssemblyInfoInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\1P\FloodFill\obj\Debug\net7.0\FloodFill.AssemblyInfo.cs
+C:\Users\david\PA17BAgo-Dic2023\1P\FloodFill\obj\Debug\net7.0\FloodFill.csproj.CoreCompileInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\1P\FloodFill\obj\Debug\net7.0\FloodFill.dll
+C:\Users\david\PA17BAgo-Dic2023\1P\FloodFill\obj\Debug\net7.0\refint\FloodFill.dll
+C:\Users\david\PA17BAgo-Dic2023\1P\FloodFill\obj\Debug\net7.0\FloodFill.pdb
+C:\Users\david\PA17BAgo-Dic2023\1P\FloodFill\obj\Debug\net7.0\FloodFill.genruntimeconfig.cache
+C:\Users\david\PA17BAgo-Dic2023\1P\FloodFill\obj\Debug\net7.0\ref\FloodFill.dll

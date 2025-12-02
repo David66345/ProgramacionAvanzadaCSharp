@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.002.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "P2PracticaXmlJsonLib", "P2PracticaXmlJsonLib\P2PracticaXmlJsonLib.csproj", "{41E1854D-7F3F-4079-AA09-44A1C2C8516C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "P2PracticaXmlJsonLibUnitTest", "P2PracticaXmlJsonLibUnitTest\P2PracticaXmlJsonLibUnitTest.csproj", "{A76D59F0-2DE5-4198-B8C1-865C484B65B2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{41E1854D-7F3F-4079-AA09-44A1C2C8516C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{41E1854D-7F3F-4079-AA09-44A1C2C8516C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{41E1854D-7F3F-4079-AA09-44A1C2C8516C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{41E1854D-7F3F-4079-AA09-44A1C2C8516C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A76D59F0-2DE5-4198-B8C1-865C484B65B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A76D59F0-2DE5-4198-B8C1-865C484B65B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A76D59F0-2DE5-4198-B8C1-865C484B65B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A76D59F0-2DE5-4198-B8C1-865C484B65B2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {81FB46A8-F8E2-4976-A304-AF31FA58DB38}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "YWr4yEOphLw3qseVgS69mO8aqMxgCHo5cUWE4+cXCrq1hbYiDEe+3F5C/OsTZ0zghSzlBAD38wkZSWAKMBlGfw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\david\\PA17BAgo-Dic2023\\2P\\P2SerializacionXmlJson2\\P2SerializacionXmlJson.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\david\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

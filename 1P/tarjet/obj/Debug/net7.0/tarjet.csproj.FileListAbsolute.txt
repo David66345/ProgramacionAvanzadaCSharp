@@ -1,0 +1,14 @@
+C:\Users\david\PA17BAgo-Dic2023\1P\tarjet\bin\Debug\net7.0\tarjet.exe
+C:\Users\david\PA17BAgo-Dic2023\1P\tarjet\bin\Debug\net7.0\tarjet.deps.json
+C:\Users\david\PA17BAgo-Dic2023\1P\tarjet\bin\Debug\net7.0\tarjet.runtimeconfig.json
+C:\Users\david\PA17BAgo-Dic2023\1P\tarjet\bin\Debug\net7.0\tarjet.dll
+C:\Users\david\PA17BAgo-Dic2023\1P\tarjet\bin\Debug\net7.0\tarjet.pdb
+C:\Users\david\PA17BAgo-Dic2023\1P\tarjet\obj\Debug\net7.0\tarjet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\PA17BAgo-Dic2023\1P\tarjet\obj\Debug\net7.0\tarjet.AssemblyInfoInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\1P\tarjet\obj\Debug\net7.0\tarjet.AssemblyInfo.cs
+C:\Users\david\PA17BAgo-Dic2023\1P\tarjet\obj\Debug\net7.0\tarjet.csproj.CoreCompileInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\1P\tarjet\obj\Debug\net7.0\tarjet.dll
+C:\Users\david\PA17BAgo-Dic2023\1P\tarjet\obj\Debug\net7.0\refint\tarjet.dll
+C:\Users\david\PA17BAgo-Dic2023\1P\tarjet\obj\Debug\net7.0\tarjet.pdb
+C:\Users\david\PA17BAgo-Dic2023\1P\tarjet\obj\Debug\net7.0\tarjet.genruntimeconfig.cache
+C:\Users\david\PA17BAgo-Dic2023\1P\tarjet\obj\Debug\net7.0\ref\tarjet.dll

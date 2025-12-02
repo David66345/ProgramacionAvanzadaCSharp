@@ -1,0 +1,14 @@
+C:\Users\david\PA17BAgo-Dic2023\1P\TwoSortedLists\bin\Debug\net7.0\TwoSortedLists.exe
+C:\Users\david\PA17BAgo-Dic2023\1P\TwoSortedLists\bin\Debug\net7.0\TwoSortedLists.deps.json
+C:\Users\david\PA17BAgo-Dic2023\1P\TwoSortedLists\bin\Debug\net7.0\TwoSortedLists.runtimeconfig.json
+C:\Users\david\PA17BAgo-Dic2023\1P\TwoSortedLists\bin\Debug\net7.0\TwoSortedLists.dll
+C:\Users\david\PA17BAgo-Dic2023\1P\TwoSortedLists\bin\Debug\net7.0\TwoSortedLists.pdb
+C:\Users\david\PA17BAgo-Dic2023\1P\TwoSortedLists\obj\Debug\net7.0\TwoSortedLists.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\PA17BAgo-Dic2023\1P\TwoSortedLists\obj\Debug\net7.0\TwoSortedLists.AssemblyInfoInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\1P\TwoSortedLists\obj\Debug\net7.0\TwoSortedLists.AssemblyInfo.cs
+C:\Users\david\PA17BAgo-Dic2023\1P\TwoSortedLists\obj\Debug\net7.0\TwoSortedLists.csproj.CoreCompileInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\1P\TwoSortedLists\obj\Debug\net7.0\TwoSortedLists.dll
+C:\Users\david\PA17BAgo-Dic2023\1P\TwoSortedLists\obj\Debug\net7.0\refint\TwoSortedLists.dll
+C:\Users\david\PA17BAgo-Dic2023\1P\TwoSortedLists\obj\Debug\net7.0\TwoSortedLists.pdb
+C:\Users\david\PA17BAgo-Dic2023\1P\TwoSortedLists\obj\Debug\net7.0\TwoSortedLists.genruntimeconfig.cache
+C:\Users\david\PA17BAgo-Dic2023\1P\TwoSortedLists\obj\Debug\net7.0\ref\TwoSortedLists.dll

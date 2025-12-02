@@ -1,0 +1,14 @@
+C:\Users\david\PA17BAgo-Dic2023\1P\BuyAndSellStocks\bin\Debug\net7.0\BuyAndSellStocks.exe
+C:\Users\david\PA17BAgo-Dic2023\1P\BuyAndSellStocks\bin\Debug\net7.0\BuyAndSellStocks.deps.json
+C:\Users\david\PA17BAgo-Dic2023\1P\BuyAndSellStocks\bin\Debug\net7.0\BuyAndSellStocks.runtimeconfig.json
+C:\Users\david\PA17BAgo-Dic2023\1P\BuyAndSellStocks\bin\Debug\net7.0\BuyAndSellStocks.dll
+C:\Users\david\PA17BAgo-Dic2023\1P\BuyAndSellStocks\bin\Debug\net7.0\BuyAndSellStocks.pdb
+C:\Users\david\PA17BAgo-Dic2023\1P\BuyAndSellStocks\obj\Debug\net7.0\BuyAndSellStocks.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\PA17BAgo-Dic2023\1P\BuyAndSellStocks\obj\Debug\net7.0\BuyAndSellStocks.AssemblyInfoInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\1P\BuyAndSellStocks\obj\Debug\net7.0\BuyAndSellStocks.AssemblyInfo.cs
+C:\Users\david\PA17BAgo-Dic2023\1P\BuyAndSellStocks\obj\Debug\net7.0\BuyAndSellStocks.csproj.CoreCompileInputs.cache
+C:\Users\david\PA17BAgo-Dic2023\1P\BuyAndSellStocks\obj\Debug\net7.0\BuyAndSellStocks.dll
+C:\Users\david\PA17BAgo-Dic2023\1P\BuyAndSellStocks\obj\Debug\net7.0\refint\BuyAndSellStocks.dll
+C:\Users\david\PA17BAgo-Dic2023\1P\BuyAndSellStocks\obj\Debug\net7.0\BuyAndSellStocks.pdb
+C:\Users\david\PA17BAgo-Dic2023\1P\BuyAndSellStocks\obj\Debug\net7.0\BuyAndSellStocks.genruntimeconfig.cache
+C:\Users\david\PA17BAgo-Dic2023\1P\BuyAndSellStocks\obj\Debug\net7.0\ref\BuyAndSellStocks.dll
