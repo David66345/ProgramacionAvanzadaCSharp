@@ -1,0 +1,81 @@
+Los indices hacen una tabla virtual donde se ordenan los datos que se requieren, lo que lo hace mas veloz
+Indices simples: solo una tabla
+Indices de Closthers: multiples tablas
+
+Framework se basa en ORM (Object Rattional Mapping), hacer el mapeo de lo que tiene una base de datos
+    Hay dos corrientes:
+        - Code First: Codigo a base de datos
+        - BD First: Base de datos a codigo
+    Migration: toma lo que hay en la base de datos
+
+    scaffolding
+    Lo genera sin la segunda y tercera forma normal
+
+    Linq: se usa programacion funcional
+    F# 
+
+    tipo de dato = .Where(a => <.Id == Id) //Se componen de un predicado, => lambda, tiene tipo IQualable
+    .FistToDefault(b => b.Where(c => ))
+
+ntext: se puede manejar con un string
+
+Las relaciones se tienen que mantener dentro del backend
+
+Navigation Properties: coleccion que obtiene el valor de la relacion de las tablas
+
+COMANDOS
+    - dotnet tool list --global : verfica las herramientas instaladas 
+    - dotnet tool --global dotnet-ef : instala la herramienta
+
+
+Practica:
+    Hacer la versión mejorada de Create y Update. Complete
+
+
+
+ASP (Asynchronus Single Page):
+    Framework para web.
+
+    Verbs: Son el tipo de request u operación que se pueden realizar:
+        GET     ->  Read
+        POST    ->  Create
+        PUT     ->  Update
+        DELETE  ->  Delete
+
+    De cliente a servidor es Request
+    De servidor a cliente es Response
+    
+    Estrcutura Cliente-Servidor
+    Se componen de Headers (Cabeceras) y el Body.
+
+    Se envia información en UTF-8 y JSON.
+
+    Tipos de códigos, como errores, que pueden regresar
+    0 a 100
+    101 a 200
+    201 a 300   El 200 regresa un OK
+    301 a 400
+    401 a 500   404 not found
+                No content, regresa el código
+
+    ASP contiene clases para poder manejar cualquier entorno web.
+
+    Razor = Blazor
+
+    Blazor Pages (tiene @ para inyectar), fucionar lenguajes
+    Tener código html e inyectarlo.
+
+    web Assenbly, destruye el código y lo pasa a bits.
+
+API
+    Exponer funciones para su uso pasada a traves de una ruta url.
+    / : Raíz
+    Le asigna un GET a la Raíz
+    , : Cambio de paramétro
+    () : Lambda vacía.
+
+    Relize
+    Testing
+    Development
+
+    Poner siempre @page en un Blazor

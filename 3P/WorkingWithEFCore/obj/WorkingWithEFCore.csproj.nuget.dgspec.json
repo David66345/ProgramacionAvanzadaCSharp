@@ -1,0 +1,226 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\david\\PA17BAgo-Dic2023\\3P\\WorkingWithEFCore\\WorkingWithEFCore.csproj": {}
+  },
+  "projects": {
+    "c:\\Users\\david\\PA17BAgo-Dic2023\\3P\\Libraries\\NorthwindDataContext\\NorthwindDataContext.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "c:\\Users\\david\\PA17BAgo-Dic2023\\3P\\Libraries\\NorthwindDataContext\\NorthwindDataContext.csproj",
+        "projectName": "NorthwindDataContext",
+        "projectPath": "c:\\Users\\david\\PA17BAgo-Dic2023\\3P\\Libraries\\NorthwindDataContext\\NorthwindDataContext.csproj",
+        "packagesPath": "C:\\Users\\david\\.nuget\\packages\\",
+        "outputPath": "c:\\Users\\david\\PA17BAgo-Dic2023\\3P\\Libraries\\NorthwindDataContext\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\david\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {
+              "c:\\Users\\david\\PA17BAgo-Dic2023\\3P\\Libraries\\NorthwindSQLiteEntity\\NorthwindSQLiteEntity.csproj": {
+                "projectPath": "c:\\Users\\david\\PA17BAgo-Dic2023\\3P\\Libraries\\NorthwindSQLiteEntity\\NorthwindSQLiteEntity.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[7.0.12, )"
+            },
+            "Microsoft.EntityFrameworkCore.Proxies": {
+              "target": "Package",
+              "version": "[7.0.12, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[7.0.12, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.400\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "c:\\Users\\david\\PA17BAgo-Dic2023\\3P\\Libraries\\NorthwindSQLiteEntity\\NorthwindSQLiteEntity.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "c:\\Users\\david\\PA17BAgo-Dic2023\\3P\\Libraries\\NorthwindSQLiteEntity\\NorthwindSQLiteEntity.csproj",
+        "projectName": "NorthwindSQLiteEntity",
+        "projectPath": "c:\\Users\\david\\PA17BAgo-Dic2023\\3P\\Libraries\\NorthwindSQLiteEntity\\NorthwindSQLiteEntity.csproj",
+        "packagesPath": "C:\\Users\\david\\.nuget\\packages\\",
+        "outputPath": "c:\\Users\\david\\PA17BAgo-Dic2023\\3P\\Libraries\\NorthwindSQLiteEntity\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\david\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[7.0.12, )"
+            },
+            "Microsoft.EntityFrameworkCore.Proxies": {
+              "target": "Package",
+              "version": "[7.0.12, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[7.0.12, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.400\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\david\\PA17BAgo-Dic2023\\3P\\WorkingWithEFCore\\WorkingWithEFCore.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\david\\PA17BAgo-Dic2023\\3P\\WorkingWithEFCore\\WorkingWithEFCore.csproj",
+        "projectName": "WorkingWithEFCore",
+        "projectPath": "C:\\Users\\david\\PA17BAgo-Dic2023\\3P\\WorkingWithEFCore\\WorkingWithEFCore.csproj",
+        "packagesPath": "C:\\Users\\david\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\david\\PA17BAgo-Dic2023\\3P\\WorkingWithEFCore\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\david\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {
+              "c:\\Users\\david\\PA17BAgo-Dic2023\\3P\\Libraries\\NorthwindDataContext\\NorthwindDataContext.csproj": {
+                "projectPath": "c:\\Users\\david\\PA17BAgo-Dic2023\\3P\\Libraries\\NorthwindDataContext\\NorthwindDataContext.csproj"
+              },
+              "c:\\Users\\david\\PA17BAgo-Dic2023\\3P\\Libraries\\NorthwindSQLiteEntity\\NorthwindSQLiteEntity.csproj": {
+                "projectPath": "c:\\Users\\david\\PA17BAgo-Dic2023\\3P\\Libraries\\NorthwindSQLiteEntity\\NorthwindSQLiteEntity.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[7.0.12, )"
+            },
+            "Microsoft.EntityFrameworkCore.Proxies": {
+              "target": "Package",
+              "version": "[7.0.12, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[7.0.12, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.400\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
